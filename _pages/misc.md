@@ -8,6 +8,8 @@ nav_order: 3
 
 #### experience
 
+- **Technical AI Safety Fellow**, ERA Cambridge · Cambridge, UK (incoming)<br>
+  Joining the Technical AI Safety track of the [Cambridge ERA:AI Fellowship](https://erafellowship.org/).
 - **Visiting Student Researcher**, Singapore University of Technology and Design · Singapore (July 2026 – present)<br>
   Working with Prof. Ezekiel Soremekun on jailbreaks in code LLMs, studying embeddings and internal activations to understand and defend against them.
 - **Research Intern**, Nanyang Technological University · Singapore (May 2026 – present)<br>
