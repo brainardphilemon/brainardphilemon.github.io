@@ -12,7 +12,7 @@ news: true # includes a list of news items
 selected_papers: true # includes a list of papers marked as “selected={true}”
 social: true # includes social icons at the bottom of the page
 ---
-I am a final-year Computer Science undergraduate at the Indian Institute of Information Technology Nagpur, advised by [Prof. Jitendra Tembhurne](https://code7wormer.github.io/profilepage/). I am currently a visiting student researcher at the Singapore University of Technology and Design under [Prof. Ezekiel Soremekun](https://ezekiel-soremekun.github.io/). At Nanyang Technological University, I work on hallucination mitigation strategies in medical LLMs under [Prof. Erik Cambria](https://www.sentic.net/erikcambria/). I am also an incoming Technical AI Safety Fellow at [ERA Cambridge](https://erafellowship.org/).
+I am an incoming Technical AI Safety Fellow at [ERA Cambridge](https://erafellowship.org/), starting January 2027. I am a final-year Computer Science undergraduate at the Indian Institute of Information Technology Nagpur, advised by [Prof. Jitendra Tembhurne](https://code7wormer.github.io/profilepage/). I am currently a visiting student researcher at the Singapore University of Technology and Design under [Prof. Ezekiel Soremekun](https://ezekiel-soremekun.github.io/). At Nanyang Technological University, I work on hallucination mitigation strategies in medical LLMs under [Prof. Erik Cambria](https://www.sentic.net/erikcambria/).
 
 **Interests:** AI Safety · AI Alignment · Mechanistic Interpretability · Red Teaming · Representation Engineering
 
