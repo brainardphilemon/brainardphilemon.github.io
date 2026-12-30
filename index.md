@@ -4,9 +4,9 @@ title: Brainard Philemon Jagati
 photo: /assets/img/profile_pic.jpg
 first_name: Brainard
 intro: >-
-  I'm an <span class="blue">incoming Technical AI Safety Fellow</span> at
-  <a class="teal" href="https://erafellowship.org/">ERA Cambridge</a>,
-  working on AI control and mechanistic interpretability.
+  I'm a <span class="blue">final-year undergrad</span> from
+  <span class="teal">IIIT&nbsp;Nagpur</span>,
+  working on AI alignment and mechanistic interpretability.
 highlight: >-
   🧠 **Starting January 2027**, I'll be at [ERA Cambridge](https://erafellowship.org/){: .hl-green},
   using **mechanistic interpretability** to detect and mitigate unsafe behavior in language models.
