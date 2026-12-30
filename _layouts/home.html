@@ -72,15 +72,4 @@ layout: default
   {%- endfor %}
   <p>My full CV is <a href="/assets/pdf/cv.pdf">here</a>.</p>
 </section>
-
-<hr>
-<section id="projects">
-  <h2>Projects</h2>
-  {%- for project in site.data.projects %}
-  <article class="entry">
-    <h3><a class="hl-{{ project.color }}" href="{{ project.url }}">{{ project.title }}</a></h3>
-    {{ project.text | markdownify }}
-  </article>
-  {%- endfor %}
-</section>
 </main>

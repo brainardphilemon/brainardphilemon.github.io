@@ -6,7 +6,7 @@
 /blogs.html: /#blog
 /misc/: /#experience
 /cv/: /#experience
-/projects/: /#projects
+/projects/: /
 /news/: /#news
 /news/announcement_1/: /#news
 /news/announcement_2/: /#news
