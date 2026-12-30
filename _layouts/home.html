@@ -79,7 +79,7 @@ layout: default
   {%- for project in site.data.projects %}
   <article class="entry">
     <h3><a class="hl-{{ project.color }}" href="{{ project.url }}">{{ project.title }}</a></h3>
-    <p>{{ project.text }}</p>
+    {{ project.text | markdownify }}
   </article>
   {%- endfor %}
 </section>

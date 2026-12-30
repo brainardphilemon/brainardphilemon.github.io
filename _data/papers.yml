@@ -2,7 +2,7 @@
   url: /assets/pdf/sala-preprint.pdf
   color: purple
   authors: Brainard Philemon Jagati, Jitendra Tembhurne, Ananya Karthikkumar Patel, Animesh Ram Tripathi, Harsh Goud
-  venue: NeurIPS NewinML Workshop, 2026
+  venue: Accepted as a poster at the NewInML Workshop @ NeurIPS 2026
   links:
     - { name: pdf, url: /assets/pdf/sala-preprint.pdf }
     - { name: workshop, url: "https://newinml.github.io/NewInML2026NeurIPS/" }

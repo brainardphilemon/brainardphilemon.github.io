@@ -1,32 +1,36 @@
-- role: Technical AI Safety Fellow
+- role: Incoming Research Fellow
   org: ERA Cambridge
   place: Cambridge, UK
   dates: starting January 2027
   text: >-
     Selected for the Technical AI Safety track of the [ERA Fellowship](https://erafellowship.org/) to conduct research on
-    AI control, using mechanistic interpretability to detect and mitigate unsafe behavior in language models.
+    AI control by using mechanistic interpretability to detect and mitigate unsafe behavior in language models.
 
 - role: Research Intern
   org: Nanyang Technological University
   place: Singapore
   dates: May 2026 – present
-  text: Working with Prof. Erik Cambria on hallucination mitigation strategies in medical LLMs.
+  text: >-
+    Conducting research with Prof. Erik Cambria on the safety of Multimodal Large Language Models (MLLMs) for medical
+    applications, focusing on the interaction of clinical images and textual information. Investigating hallucination
+    mitigation mechanisms in medical MLLMs using non-RAG-based methods.
 
-- role: Visiting Student Researcher
+- role: Visiting Student
   org: Singapore University of Technology and Design
   place: Singapore
   dates: July 2026 – December 2026
   text: >-
-    Worked with Prof. Ezekiel Soremekun on jailbreaks in code LLMs, studying embeddings and internal activations to
-    understand and defend against them.
+    Conducted research with Prof. Ezekiel Soremekun on jailbreak attacks and defenses for code LLMs. Worked on black-box
+    attacks that leverage the reasoning and advanced capabilities of recent frontier models.
 
 - role: Applied Scientist
   org: Nvtha AI
   place: Singapore
   dates: August 2026 – December 2026
   text: >-
-    Contributed to hallucination detection research using representation-based signals, evaluation, and failure analysis
-    for LLM workflows.
+    Developed and evaluated hallucination detection methods for language models, using representation-based signals to
+    identify unsupported outputs and adapting the approach for deployment. Compared detection approaches, analyzed
+    failures, and improved robustness for real-world LLM workflows.
 
 - role: Undergraduate Researcher
   org: Indian Institute of Information Technology Nagpur
