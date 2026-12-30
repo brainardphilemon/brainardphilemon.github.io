@@ -9,7 +9,7 @@ intro: >-
   working on AI alignment and mechanistic interpretability.
 highlight: >-
   🧠 **Starting January 2027**, I'll be at [ERA Cambridge](https://erafellowship.org/){: .hl-green},
-  using **mechanistic interpretability** to detect and mitigate unsafe behavior in language models.
+  working on **mechanistic interpretability for AI control**, to detect and mitigate unsafe behavior in LLMs.
 ---
 I am a final-year Computer Science undergraduate at the Indian Institute of Information Technology Nagpur, advised by [Prof. Jitendra Tembhurne](https://code7wormer.github.io/profilepage/). At Nanyang Technological University, I work on hallucination mitigation strategies in medical multimodal LLMs under [Prof. Erik Cambria](https://www.sentic.net/erikcambria/){: .hl-pink}. From July to December 2026, I was a visiting student researcher at the Singapore University of Technology and Design under [Prof. Ezekiel Soremekun](https://ezekiel-soremekun.github.io/){: .hl-blue}.
 
