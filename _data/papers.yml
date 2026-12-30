@@ -1,0 +1,24 @@
+- title: Semantic-Aware Logit Adjustment for Long-Tailed Recognition
+  url: /assets/pdf/sala-preprint.pdf
+  color: purple
+  authors: Brainard Philemon Jagati, Jitendra Tembhurne, Ananya Karthikkumar Patel, Animesh Ram Tripathi, Harsh Goud
+  venue: NeurIPS NewinML Workshop, 2026
+  links:
+    - { name: pdf, url: /assets/pdf/sala-preprint.pdf }
+    - { name: workshop, url: "https://newinml.github.io/NewInML2026NeurIPS/" }
+
+- title: A Comprehensive Survey of Logit Adjustment Methods for Long-Tailed Recognition
+  url: https://doi.org/10.36227/techrxiv.177127395.56824258/v1
+  color: green
+  authors: Brainard Philemon Jagati, Ananya Karthikkumar Patel, Jitendra Tembhurne, Harsh Goud
+  venue: Preprint
+  links:
+    - { name: techrxiv, url: "https://doi.org/10.36227/techrxiv.177127395.56824258/v1" }
+
+- title: Class Confidence Aware Reweighting for Long Tailed Learning
+  url: https://arxiv.org/abs/2601.15924
+  color: blue
+  authors: Brainard Philemon Jagati, Jitendra Tembhurne, Harsh Goud, Rudra Pratap Singh, Chandrashekhar Meshram
+  venue: Preprint
+  links:
+    - { name: arxiv, url: "https://arxiv.org/abs/2601.15924" }

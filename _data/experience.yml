@@ -1,0 +1,43 @@
+- role: Technical AI Safety Fellow
+  org: ERA Cambridge
+  place: Cambridge, UK
+  dates: starting January 2027
+  text: >-
+    Selected for the Technical AI Safety track of the [ERA Fellowship](https://erafellowship.org/) to conduct research on
+    AI control, using mechanistic interpretability to detect and mitigate unsafe behavior in language models.
+
+- role: Research Intern
+  org: Nanyang Technological University
+  place: Singapore
+  dates: May 2026 – present
+  text: Working with Prof. Erik Cambria on hallucination mitigation strategies in medical LLMs.
+
+- role: Visiting Student Researcher
+  org: Singapore University of Technology and Design
+  place: Singapore
+  dates: July 2026 – December 2026
+  text: >-
+    Worked with Prof. Ezekiel Soremekun on jailbreaks in code LLMs, studying embeddings and internal activations to
+    understand and defend against them.
+
+- role: Applied Scientist
+  org: Nvtha AI
+  place: Singapore
+  dates: August 2026 – December 2026
+  text: >-
+    Contributed to hallucination detection research using representation-based signals, evaluation, and failure analysis
+    for LLM workflows.
+
+- role: Undergraduate Researcher
+  org: Indian Institute of Information Technology Nagpur
+  place: India
+  dates: September 2025 – May 2026
+  text: Worked with Prof. Jitendra Tembhurne on logit adjustment methods to handle imbalanced datasets.
+
+- role: Research Intern
+  org: Indian Institute of Technology Hyderabad
+  place: India
+  dates: May 2025 – July 2025
+  text: >-
+    Worked with Prof. Sidhardh on a U-Net model to predict strain maps from experimental images and automate crack-tip
+    localization.

@@ -1,0 +1,86 @@
+---
+layout: default
+---
+<header class="intro">
+  <img class="photo" src="{{ page.photo }}" alt="Portrait of {{ site.title }}" width="200" height="200">
+  <div class="intro-text">
+    <p class="name">{{ site.title }}</p>
+    <h1>Hey! I'm <span class="coral">{{ page.first_name }}</span> <span aria-hidden="true">👋</span></h1>
+    <p class="tagline">{{ page.intro }}</p>
+  </div>
+</header>
+
+<div class="highlight-box">{{ page.highlight | markdownify }}</div>
+
+<nav class="links" aria-label="Profiles">
+  {%- for link in site.links %}
+  <a class="hl-{{ link.color }}" href="{{ link.url }}">{{ link.name }}</a>
+  {%- endfor %}
+</nav>
+
+<main>
+<hr>
+<section id="about">
+  <h2>About me</h2>
+  {{ content }}
+</section>
+
+<hr>
+<section id="news">
+  <h2>News</h2>
+  <ul class="arrows">
+    {%- assign news = site.news | sort: "date" | reverse %}
+    {%- for item in news %}
+    <li>{{ item.content | markdownify | remove: "<p>" | remove: "</p>" | strip }} <span class="date">({{ item.date | date: "%b %-d, %Y" }})</span></li>
+    {%- endfor %}
+  </ul>
+</section>
+
+<hr>
+<section id="papers">
+  <h2>Papers</h2>
+  {%- for paper in site.data.papers %}
+  <article class="entry">
+    <h3><a class="hl-{{ paper.color }}" href="{{ paper.url }}">{{ paper.title }}</a>
+      <span class="extras">[{% for l in paper.links %}<a href="{{ l.url }}">{{ l.name }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}]</span></h3>
+    <p>{{ paper.authors | replace: site.title, "<strong>Brainard Philemon Jagati</strong>" }}<br>{{ paper.venue }}</p>
+  </article>
+  {%- endfor %}
+</section>
+
+<hr>
+<section id="blog">
+  <h2>Blog</h2>
+  {%- assign colors = "coral,purple,green,blue" | split: "," %}
+  {%- for post in site.posts %}
+  {%- assign c = forloop.index0 | modulo: 4 %}
+  <article class="entry">
+    <h3><a class="hl-{{ colors[c] }}" href="{{ post.url }}">{{ post.title }}</a> <span class="date">({{ post.date | date: "%b %Y" }})</span></h3>
+    <p>{{ post.description }}</p>
+  </article>
+  {%- endfor %}
+</section>
+
+<hr>
+<section id="experience">
+  <h2>Experience</h2>
+  {%- for job in site.data.experience %}
+  <article class="entry">
+    <h3><strong>{{ job.role }}</strong>, {{ job.org }} · {{ job.place }} <span class="date">({{ job.dates }})</span></h3>
+    {{ job.text | markdownify }}
+  </article>
+  {%- endfor %}
+  <p>My full CV is <a href="/assets/pdf/cv.pdf">here</a>.</p>
+</section>
+
+<hr>
+<section id="projects">
+  <h2>Projects</h2>
+  {%- for project in site.data.projects %}
+  <article class="entry">
+    <h3><a class="hl-{{ project.color }}" href="{{ project.url }}">{{ project.title }}</a></h3>
+    <p>{{ project.text }}</p>
+  </article>
+  {%- endfor %}
+</section>
+</main>

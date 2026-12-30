@@ -3,10 +3,9 @@ layout: post
 title: "LLM-as-a-Neuron: Replacing neurons in a neural network with reasoning models"
 date: 2026-11-05 12:00:00+0800
 description: Each neuron did its own arithmetic and decided its own weights, seeing only the loss. What the neurons said, how they moved their weights, and where it beat (and lost to) ordinary training.
-toc:
-  sidebar: left
+toc: true
 _styles: >
-  #markdown-content{--ink:var(--global-text-color);--muted:var(--global-text-color-light);--line:var(--global-divider-color);--accent:var(--global-theme-color);--accent-light:rgba(185,50,50,.05)}
+  #markdown-content{--ink:var(--text);--muted:var(--text-muted);--accent-light:var(--accent-tint)}
   #markdown-content .artifacts{margin:0 0 1.5rem}
   #markdown-content .small-label{text-transform:uppercase;letter-spacing:.12em;font-size:.72rem;font-weight:600;color:var(--accent)}
   #markdown-content .hero-figure{margin:0 0 2rem}
@@ -16,9 +15,9 @@ _styles: >
   #markdown-content .callout{background:var(--accent-light);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:4px;padding:1.1rem 1.3rem;margin:1.5rem 0}
   #markdown-content .callout>.small-label{display:block;margin-bottom:.5rem}
   #markdown-content .callout p:last-child,#markdown-content .callout ul:last-child{margin-bottom:0}
-  #markdown-content .callout-warn{background:var(--global-warning-block-bg);border-left-color:var(--global-warning-block)}
-  #markdown-content .callout-warn>.small-label{color:var(--global-warning-block-title)}
-  #markdown-content .callout-plain{background:var(--global-bg-color);border-left-color:var(--ink)}
+  #markdown-content .callout-warn{background:var(--warn-bg);border-left-color:var(--warn)}
+  #markdown-content .callout-warn>.small-label{color:var(--warn)}
+  #markdown-content .callout-plain{background:var(--bg);border-left-color:var(--ink)}
   #markdown-content .callout-plain>.small-label{color:var(--ink)}
   #markdown-content .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--ink);border-bottom:1px solid var(--line);margin:1.6rem 0 .5rem}
   #markdown-content .stat{padding:1rem 1rem 1rem 0}
@@ -31,7 +30,7 @@ _styles: >
   #markdown-content ul.checks{list-style:none;padding:0;margin:0}
   #markdown-content .checks li{position:relative;padding-left:1.6rem;margin-bottom:.35rem}
   #markdown-content .checks li::before{content:"";position:absolute;left:.15rem;top:.4em;width:.45rem;height:.8rem;border:solid var(--accent);border-width:0 2px 2px 0;transform:rotate(45deg)}
-  #markdown-content .card{display:block;background:var(--global-card-bg-color);border:1px solid var(--line);border-radius:4px;padding:1.2rem 1.3rem;box-shadow:none}
+  #markdown-content .card{display:block;background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:1.2rem 1.3rem;box-shadow:none}
   #markdown-content .card p:last-child{margin-bottom:0}
   #markdown-content .card h3{margin:0 0 .5rem;font-size:1.1rem}
   #markdown-content .card-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:1.3rem 0 1.7rem}
@@ -46,7 +45,7 @@ _styles: >
   #markdown-content .chip::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
   #markdown-content .m-haiku{color:#8a6a35;background:#faf6ee;border-color:#ece2cf}
   #markdown-content .m-nemo{color:#3d6b4b;background:#eef5f0;border-color:#d2e3d7}
-  #markdown-content .m-astra{color:var(--accent);background:var(--accent-light);border-color:rgba(185,50,50,.25)}
+  #markdown-content .m-astra{color:var(--accent);background:var(--accent-light);border-color:rgba(201,55,86,.25)}
   #markdown-content .finding{margin:1.2rem 0}
   #markdown-content .finding .card-title{font-size:1.12rem;line-height:1.4;margin:0 0 .7rem}
   #markdown-content .model-card{display:grid;grid-template-columns:220px minmax(0,1fr);gap:1.5rem;margin:1rem 0}
@@ -60,7 +59,7 @@ _styles: >
   #markdown-content .m-nemo-c{--mc:#4f8a61}
   #markdown-content .m-astra-c{--mc:var(--accent)}
   #markdown-content .task-card .tags{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.9rem}
-  #markdown-content .tag{font-size:.75rem;padding:.15rem .5rem;border-radius:3px;background:var(--global-code-bg-color);color:var(--ink);border:1px solid var(--line);white-space:nowrap}
+  #markdown-content .tag{font-size:.75rem;padding:.15rem .5rem;border-radius:3px;background:var(--code-bg);color:var(--ink);border:1px solid var(--line);white-space:nowrap}
   #markdown-content .tag.mono{font-family:monospace}
   #markdown-content .table-wrap{overflow-x:auto;margin:0 0 1.4rem}
   #markdown-content table{border-collapse:collapse;width:100%;font-size:.9rem;line-height:1.45}
@@ -78,13 +77,13 @@ _styles: >
   #markdown-content .work-wide{grid-column:1/-1}
   #markdown-content .use-card .idx{display:block;font-size:1rem;color:var(--accent);margin-bottom:.35rem}
   #markdown-content .end-card{margin-top:3rem;border-top:1px solid var(--line);padding-top:1.5rem}
-  #markdown-content a.btn{color:var(--global-text-color);border:1px solid var(--global-text-color);padding:.25rem 1rem;margin:0 .4rem .4rem 0}
-  #markdown-content a.btn:hover{color:var(--global-theme-color);border-color:var(--global-theme-color)}
+  #markdown-content a.btn{color:var(--text);border:1px solid var(--text);padding:.25rem 1rem;margin:0 .4rem .4rem 0}
+  #markdown-content a.btn:hover{color:var(--accent);border-color:var(--accent)}
   #markdown-content .btn-row{display:flex;flex-wrap:wrap;gap:.1rem}
   #markdown-content .end-card .fine{font-size:.85rem;color:var(--muted);margin:1.2rem 0 0}
   @media(max-width:640px){#markdown-content .stats{grid-template-columns:repeat(2,minmax(0,1fr))}#markdown-content .stat:nth-child(3){padding-left:0;border-left:0}#markdown-content .stat:nth-child(n+3){border-top:1px solid var(--line)}#markdown-content .card-grid{grid-template-columns:1fr}#markdown-content .model-card{grid-template-columns:1fr;gap:1rem}#markdown-content .flow{grid-template-columns:1fr}#markdown-content .flow-arrow{transform:rotate(90deg);justify-self:center}}
 ---
-<p class="artifacts"><a class="btn btn-sm z-depth-0" role="button" href="https://github.com/brainardphilemon/llms-as-neurons/" target="_blank" rel="noopener noreferrer">Artifacts: logs, prompts &amp; plots</a></p>
+<p class="artifacts"><a class="btn" role="button" href="https://github.com/brainardphilemon/llms-as-neurons/" target="_blank" rel="noopener noreferrer">Artifacts: logs, prompts &amp; plots</a></p>
 <figure class="hero-figure"><img src="/assets/img/blog/llm-as-a-neuron.webp" alt="Diagram of a neural network with three layers of neurons, where every neuron is drawn as a brain labelled LLM, connected by arrows from layer to layer." width="1920" height="1080"><figcaption>The LLM-as-a-neuron network.</figcaption></figure>
 
       <section id="tldr" aria-label="TL;DR">
@@ -292,8 +291,8 @@ activation: relu</code></pre></div>
         <p>These results are early findings from ongoing experiments, and there’s more to come. If you have ideas about this method, spot something wrong, or just want to talk, please reach out. I’d love to connect.</p>
         <p class="reach">Reach me out:</p>
         <div class="btn-row">
-          <a class="btn btn-sm z-depth-0" role="button" href="mailto:brainardjagati27@gmail.com">brainardjagati27@gmail.com</a>
-          <a class="btn btn-sm z-depth-0" role="button" href="https://github.com/brainardphilemon/llms-as-neurons/" target="_blank" rel="noopener noreferrer">Artifacts on GitHub</a>
+          <a class="btn" role="button" href="mailto:brainardjagati27@gmail.com">brainardjagati27@gmail.com</a>
+          <a class="btn" role="button" href="https://github.com/brainardphilemon/llms-as-neurons/" target="_blank" rel="noopener noreferrer">Artifacts on GitHub</a>
         </div>
         <p class="fine">~Drafted with the help of AI Tools and my sleepy brain.</p>
       </section>

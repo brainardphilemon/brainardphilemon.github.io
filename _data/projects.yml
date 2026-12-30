@@ -1,0 +1,20 @@
+- title: Neural network from scratch in C++
+  url: https://github.com/brainardphilemon/neuralnetwork-in-cpp
+  color: orange
+  text: >-
+    A configurable feedforward network built with the C++ standard library. It trains with ReLU activations,
+    backpropagation, and gradient descent for regression on housing data.
+
+- title: Sparse strain field prediction with U-Net
+  url: https://github.com/brainardphilemon/sparse-strainfield-generation
+  color: blue
+  text: >-
+    A U-Net predicts three strain components from microscopic speckle images. A masked loss lets it learn from the small
+    fraction of pixels with valid measurements.
+
+- title: A backdoor defense for language models
+  url: https://github.com/brainardphilemon/A-Backdoor-Defense-for-LLMs
+  color: pink
+  text: >-
+    An extension of ONION that studies leave-one-out embedding shifts and early-layer signals to identify textual
+    backdoor triggers.

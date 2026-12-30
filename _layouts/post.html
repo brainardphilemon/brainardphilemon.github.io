@@ -1,0 +1,32 @@
+---
+layout: default
+---
+<nav class="back"><a href="/">← {{ site.title }}</a></nav>
+<main>
+<article class="post">
+  <header>
+    <h1>{{ page.title }}</h1>
+    <p class="date">{{ page.date | date: "%B %-d, %Y" }}</p>
+    {%- if page.description %}
+    <p class="summary">{{ page.description }}</p>
+    {%- endif %}
+  </header>
+  {%- if page.toc %}
+  <nav class="toc" aria-label="Contents">
+    <p>Contents</p>
+    <ul>
+      {%- assign parts = content | split: '<h2 id="' %}
+      {%- for part in parts offset: 1 %}
+      {%- assign head = part | split: "</h2>" | first %}
+      {%- unless head contains "data-toc-skip" %}
+      <li><a href="#{{ head | split: '"' | first }}">{{ head | split: ">" | last }}</a></li>
+      {%- endunless %}
+      {%- endfor %}
+    </ul>
+  </nav>
+  {%- endif %}
+  <div id="markdown-content">
+{{ content }}
+  </div>
+</article>
+</main>

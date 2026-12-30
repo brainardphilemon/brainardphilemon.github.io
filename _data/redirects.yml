@@ -1,0 +1,18 @@
+# Old address: new address. Keeps links from earlier versions of the site working.
+/papers/: /#papers
+/publications/: /#papers
+/blog/: /#blog
+/blog/2026/: /#blog
+/blogs.html: /#blog
+/misc/: /#experience
+/cv/: /#experience
+/projects/: /#projects
+/news/: /#news
+/news/announcement_1/: /#news
+/news/announcement_2/: /#news
+/news/announcement_3/: /#news
+/news/announcement_4/: /#news
+/news/announcement_5/: /#news
+/news/announcement_6/: /#news
+/llms-as-neurons.html: /blog/2026/llm-as-a-neuron/
+/nus-workshop.html: /blog/2026/nus-workshop/
