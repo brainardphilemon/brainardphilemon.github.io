@@ -60,16 +60,4 @@ layout: default
   </article>
   {%- endfor %}
 </section>
-
-<hr>
-<section id="experience">
-  <h2>Experience</h2>
-  {%- for job in site.data.experience %}
-  <article class="entry">
-    <h3><strong>{{ job.role }}</strong>, {{ job.org }} · {{ job.place }} <span class="date">({{ job.dates }})</span></h3>
-    {{ job.text | markdownify }}
-  </article>
-  {%- endfor %}
-  <p>My full CV is <a href="/assets/pdf/cv.pdf">here</a>.</p>
-</section>
 </main>

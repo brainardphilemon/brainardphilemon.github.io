@@ -4,8 +4,8 @@
 /blog/: /#blog
 /blog/2026/: /#blog
 /blogs.html: /#blog
-/misc/: /#experience
-/cv/: /#experience
+/misc/: /
+/cv/: /assets/pdf/cv.pdf
 /projects/: /
 /news/: /#news
 /news/announcement_1/: /#news

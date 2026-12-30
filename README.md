@@ -10,7 +10,6 @@ The design is adapted from [David Heineman's website](https://davidheineman.com/
 | Intro line, highlight box, about me | `index.md` |
 | News | `_news/announcement_*.md` (add a file with a `date` and one line of text) |
 | Papers | `_data/papers.yml` |
-| Experience | `_data/experience.yml` |
 | Blog posts | `_posts/` |
 | CV | `assets/pdf/cv.pdf` (and a copy at `cv.pdf`) |
 | Email, resume, scholar, github, linkedin links | `_config.yml` |
